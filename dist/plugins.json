@@ -18,24 +18,6 @@
     "url": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/com.makototokioki.animecix.sky"
   },
   {
-    "packageName": "com.makototokioki.anizium",
-    "name": "Anizium",
-    "version": 8,
-    "description": "Türkçe dublaj ve altyazılı anime izleme kaynağı.",
-    "baseUrl": "https://api.anizium.co",
-    "authors": [
-      "Makoto Tokioki"
-    ],
-    "languages": [
-      "tr"
-    ],
-    "categories": [
-      "Anime"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/icons/com.makototokioki.anizium.png",
-    "url": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/com.makototokioki.anizium.sky"
-  },
-  {
     "packageName": "com.makototokioki.asyawatch",
     "name": "Asyawatch",
     "version": 13,
@@ -87,7 +69,7 @@
   {
     "packageName": "com.makototokioki.belgeselx",
     "name": "BelgeselX",
-    "version": 16,
+    "version": 17,
     "description": "Türkçe dublaj ve altyazılı HD belgesel izleme kaynağı.",
     "baseUrl": "https://belgeselx.com",
     "domains": [
@@ -185,10 +167,14 @@
   {
     "packageName": "com.makototokioki.dramadizilerim",
     "name": "Drama Dizilerim",
-    "version": 5,
+    "version": 6,
     "description": "Drama Dizilerim — Kore, Çin ve kısa drama dizilerini Türkçe altyazılı ve dublajlı, HD kalitede izleme kaynağı.",
-    "baseUrl": "https://dramadizilerim.com",
+    "baseUrl": "https://dramadizilerim1.com",
     "domains": [
+      {
+        "name": "dramadizilerim1.com",
+        "url": "https://dramadizilerim1.com"
+      },
       {
         "name": "dramadizilerim.com",
         "url": "https://dramadizilerim.com"
@@ -368,7 +354,7 @@
   {
     "packageName": "com.makototokioki.selcukflix",
     "name": "Selcukflix",
-    "version": 11,
+    "version": 12,
     "description": "Selcukflix — en yeni ve popüler yabancı dizi ve filmleri Türkçe dublaj ve altyazılı, Full HD izleme kaynağı.",
     "baseUrl": "https://selcukflix.app",
     "domains": [
@@ -547,7 +533,7 @@
   {
     "packageName": "com.makototokioki.yts",
     "name": "YTS",
-    "version": 3,
+    "version": 4,
     "description": "YTS film arşivi — torrent üzerinden yüksek kalite film izleme kaynağı.",
     "baseUrl": "https://yts.lt",
     "domains": [
