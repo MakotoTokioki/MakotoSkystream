@@ -463,7 +463,7 @@
   {
     "packageName": "com.makototokioki.tlc",
     "name": "TLC",
-    "version": 4,
+    "version": 5,
     "description": "TLC Türkiye programları, belgeselleri ve reality şovlarını Türkçe izleme kaynağı.",
     "baseUrl": "https://www.tlctv.com.tr",
     "domains": [
