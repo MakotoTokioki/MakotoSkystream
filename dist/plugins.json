@@ -221,7 +221,7 @@
   {
     "packageName": "com.makototokioki.hdfilmcehennemi",
     "name": "HDFilmCehennemi",
-    "version": 9,
+    "version": 10,
     "description": "Türkiye'nin en hızlı HD film ve dizi izleme kaynağı.",
     "baseUrl": "https://www.hdfilmcehennemi.nl",
     "domains": [
