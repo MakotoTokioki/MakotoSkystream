@@ -195,7 +195,7 @@
   {
     "packageName": "com.makototokioki.filmmakinesi",
     "name": "FilmMakinesi",
-    "version": 6,
+    "version": 7,
     "description": "Film Makinesi — en yeni ve güncel filmleri Full HD kalitede Türkçe dublaj ve altyazılı izleme kaynağı.",
     "baseUrl": "https://filmmakinesi.to",
     "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
@@ -203,6 +203,10 @@
       {
         "name": "filmmakinesi.to",
         "url": "https://filmmakinesi.to"
+      },
+      {
+        "name": "filmmakinesi.co",
+        "url": "https://filmmakinesi.co"
       }
     ],
     "authors": [
