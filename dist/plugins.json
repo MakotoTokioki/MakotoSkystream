@@ -358,7 +358,7 @@
   {
     "packageName": "com.makototokioki.selcukflix",
     "name": "Selcukflix",
-    "version": 12,
+    "version": 13,
     "description": "Selcukflix — en yeni ve popüler yabancı dizi ve filmleri Türkçe dublaj ve altyazılı, Full HD izleme kaynağı.",
     "baseUrl": "https://selcukflix.app",
     "domains": [
