@@ -20,7 +20,7 @@
   {
     "packageName": "com.makototokioki.asyawatch",
     "name": "Asyawatch",
-    "version": 13,
+    "version": 14,
     "description": "Asyawatch — Kore, Çin ve diğer Asya dizilerini Türkçe altyazılı ve dublajlı, Full HD izleme kaynağı.",
     "baseUrl": "https://asyawatch.com",
     "domains": [
