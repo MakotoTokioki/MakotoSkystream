@@ -2,7 +2,7 @@
   {
     "packageName": "com.makototokioki.animecix",
     "name": "AnimeciX",
-    "version": 12,
+    "version": 13,
     "description": "Türkçe altyazılı anime izleme kaynağı.",
     "baseUrl": "https://animecix.tv",
     "authors": [
@@ -20,7 +20,7 @@
   {
     "packageName": "com.makototokioki.asyawatch",
     "name": "Asyawatch",
-    "version": 14,
+    "version": 15,
     "description": "Asyawatch — Kore, Çin ve diğer Asya dizilerini Türkçe altyazılı ve dublajlı, Full HD izleme kaynağı.",
     "baseUrl": "https://asyawatch.com",
     "domains": [
