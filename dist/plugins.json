@@ -117,7 +117,7 @@
   {
     "packageName": "com.makototokioki.cizgivedizi",
     "name": "Çizgi ve Dizi",
-    "version": 3,
+    "version": 4,
     "description": "Türkçe dublaj çizgi diziler, animeler ve filmler izleme kaynağı.",
     "baseUrl": "https://cizgivedizi.net",
     "domains": [
