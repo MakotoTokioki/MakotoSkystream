@@ -115,6 +115,35 @@
     "url": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/com.makototokioki.cizgimax.sky"
   },
   {
+    "packageName": "com.makototokioki.cizgivedizi",
+    "name": "Çizgi ve Dizi",
+    "version": 1,
+    "description": "Türkçe dublaj çizgi diziler, animeler ve filmler izleme kaynağı.",
+    "baseUrl": "https://cizgivedizi.net",
+    "domains": [
+      {
+        "name": "cizgivedizi.net",
+        "url": "https://cizgivedizi.net"
+      },
+      {
+        "name": "www.cizgivedizi.net",
+        "url": "https://www.cizgivedizi.net"
+      }
+    ],
+    "authors": [
+      "Makoto Tokioki"
+    ],
+    "languages": [
+      "tr"
+    ],
+    "categories": [
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/icons/com.makototokioki.cizgivedizi.png",
+    "url": "https://raw.githubusercontent.com/MakotoTokioki/MakotoSkystream/plugins/dist/com.makototokioki.cizgivedizi.sky"
+  },
+  {
     "packageName": "com.makototokioki.diziasia",
     "name": "DiziAsia",
     "version": 7,
