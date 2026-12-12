@@ -258,7 +258,7 @@
   {
     "packageName": "com.makototokioki.inatbox",
     "name": "InatBox",
-    "version": 13,
+    "version": 14,
     "description": "InatBox canlı TV, film ve dizi kaynağı.",
     "baseUrl": "https://dizilabmedia.top",
     "domains": [
